@@ -1,0 +1,6 @@
+{
+  "name": "Obsidian Notion Hybrid Note",
+  "description": "A powerful hybrid workspace combining Obsidian bidirectional graph & local Markdown vault with Notion block-based editor, databases, and real-time online collaboration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
